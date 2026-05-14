@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+  <meta charset="UTF-8">
+  <title>HTML语言包转换工具</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="sidebar">
+    <h2>语言包转换工具</h2>
+    <p>上传HTML文件，自动生成语言包。</p>
+    <input type="text" id="prefix" placeholder="命名前缀，如 goods.Alarm_Light_Camera_" />
+    <button id="exportBtn">导出语言包</button>
+  </div>
+
+  <div class="main">
+    <div class="upload-area" id="uploadArea">点击或拖拽HTML文件到此处</div>
+    <div class="preview">
+      <div class="preview-box">
+        <h3>原始HTML</h3>
+        <pre id="original"></pre>
+      </div>
+      <div class="preview-box">
+        <h3>替换后HTML</h3>
+        <pre id="converted"></pre>
+      </div>
+      <div class="preview-box">
+        <h3>语言包JSON</h3>
+        <pre id="langpack"></pre>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
